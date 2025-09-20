@@ -1,0 +1,88 @@
+<!-- -- Shorcut HTML -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar CSS dasar</title>
+    <!-- tag style untuk membuat css internal -->
+    <style>
+      /* id dengan simbol pagar # */
+      #box1 {
+        background-color: rgb(194, 187, 155);
+        height: 100px;
+        color: black;
+        padding: 20px;
+      }
+      #box2 {
+        background-color: rgb(202, 169, 225);
+        color: azure;
+        width: 500px;
+        height: 150px;
+        padding: 20px;
+        margin: 20px;
+      }
+
+      #box2 h3 {
+        text-align: center;
+      }
+      /* Class dengan simbol titik (.) */
+
+      .header {
+        color: white;
+        background-color: black;
+      }
+      .Isidiv {
+        color: rgb(228, 8, 8);
+        font-size: xx-large;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- pake "fungsi class nya dengan class= "nama class nya" -->
+    <h1>Belajar CSS dasar</h1>
+    <h2>Ini h2</h2>
+    <div id="box1">
+      <h3 class="header">Belajar div boyy</h3>
+      <p class="Isidiv">Ini is div nya boyyy</p>
+    </div>
+    <div id="box2">
+      <h3>My profile</h3>
+      <p>Nama : Agus Sugus</p>
+      <p>Umur : 190 tahun</p>
+    </div>
+
+    <div style="background-color: rgb(194, 203, 205)">
+      <h3 style="color: #349161">Belajar div boyy</h3>
+      <p style="color: darkgreen">Ini is div nya boyyy</p>
+    </div>
+
+    <div>
+      <h3 style="text-align: center">My profile</h3>
+      <p>Nama : Agus Sugus</p>
+      <p>Umur : 190 tahun</p>
+    </div>
+
+    <div id="box3">
+         <h3>Jenis2 List</h3>
+         <!-- shortcut emmet ul>li*4 (struktur li + 4) -->
+        <ul>
+          <li>Kyrie Irving</li>
+          <li>Stephen Curry</li>
+          <li>LaMelo Ball</li>
+          <li>Michael Jordan</li>
+          <li>Kobe Bryant</li>
+        </ul>
+
+        <ol>
+          <li>Kevin Durant</li>
+          <li>Victor Wembayama</li>
+          <li>Aaron Gordon</li>
+          <li>Giannis Antetokounmpo</li>
+          <li>Devin Booker</li>
+        </ol>
+
+
+    </div>
+  </body>
+</html>
